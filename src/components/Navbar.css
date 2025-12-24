@@ -1,0 +1,184 @@
+:root {
+  --deep-maroon: #6f102c;
+  --bright-gold: #f1d27a;
+  --soft-white: #f8f9fa;
+  --glass-white: rgba(255, 255, 255, 0.95);
+  --shadow-sm: 0 2px 10px rgba(0,0,0,0.1);
+  --shadow-lg: 0 10px 30px rgba(0,0,0,0.15);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.main-navigation {
+  position: relative;
+  z-index: 2000;
+  width: 100%;
+}
+
+/* Branding Layer */
+.branding-layer {
+  background: var(--deep-maroon);
+  padding: 15px 0;
+  color: white;
+  border-bottom: 3px solid var(--bright-gold);
+}
+
+.container-wide {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.brand-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logos { display: flex; align-items: center; gap: 15px; }
+.logo-img { height: 65px; width: auto; transition: var(--transition); }
+
+.college-info { text-align: center; }
+.title-text {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+.title-text span { color: var(--bright-gold); }
+.title-text small {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+.dist-pill {
+  background: #004aad; /* Refined blue */
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Navigation Layer */
+.nav-links-layer {
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list li a {
+  display: block;
+  padding: 18px 22px;
+  color: var(--deep-maroon);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: var(--transition);
+  position: relative;
+}
+
+.nav-list li a::after {
+  content: '';
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--bright-gold);
+  transition: var(--transition);
+  transform: translateX(-50%);
+}
+
+.nav-list li a:hover, .nav-list li a.active-link {
+  color: #c41e3a;
+}
+
+.nav-list li a:hover::after, .nav-list li a.active-link::after {
+  width: 25px;
+}
+
+.contact-cta {
+  background: var(--deep-maroon);
+  color: white !important;
+  margin: 10px 0 10px 15px;
+  padding: 8px 20px !important;
+  border-radius: 5px;
+}
+
+.contact-cta:hover { background: var(--bright-gold); color: var(--deep-maroon) !important; }
+
+/* Sticky State */
+.is-sticky .nav-links-layer {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: var(--glass-white);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-lg);
+  animation: slideDown 0.4s ease;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(0); }
+}
+
+/* Mobile Styling */
+.nav-trigger { display: none; background: none; border: none; cursor: pointer; }
+
+@media (max-width: 1024px) {
+  .nav-trigger { display: block; }
+  .logo-img { height: 50px; }
+  .title-text { font-size: 1.1rem; }
+  .location-badge { display: none; }
+  .d-hide-mobile { display: none; }
+
+  .nav-links-layer {
+    position: fixed;
+    right: -100%;
+    top: 0;
+    height: 100vh;
+    width: 280px;
+    background: var(--deep-maroon);
+    z-index: 3000;
+    padding: 80px 20px;
+  }
+
+  .nav-links-layer.menu-open { right: 0; }
+
+  .nav-list { flex-direction: column; align-items: flex-start; }
+  .nav-list li a { color: white; width: 100%; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .contact-cta { margin: 20px 0; width: 100%; text-align: center; }
+
+  /* Burger Animation */
+  .burger-icon span {
+    display: block; width: 25px; height: 3px; background: var(--bright-gold);
+    margin: 5px 0; transition: 0.4s;
+  }
+  .nav-trigger.active span:nth-child(1) { transform: rotate(-45deg) translate(-5px, 6px); }
+  .nav-trigger.active span:nth-child(2) { opacity: 0; }
+  .nav-trigger.active span:nth-child(3) { transform: rotate(45deg) translate(-5px, -6px); }
+}
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(4px);
+  z-index: 2500;
+}

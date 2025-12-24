@@ -1,0 +1,88 @@
+:root {
+  --maroon: #6f102c;
+  --maroon-dark: #4a0a1d;
+  --maroon-soft: #fff5f7;
+  --gold: #f1d27a;
+  --gold-light: #fbeebf;
+  --white: #ffffff;
+}
+
+.admission-portal { background-color: #fcfcfc; }
+
+/* HERO SECTION */
+.admission-hero {
+  background:url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1500&q=80') center/cover;
+  padding: 100px 0;
+  border-bottom: 5px solid var(--gold);
+}
+
+.badge-pill-gold {
+  background: var(--gold);
+  color: var(--maroon);
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+.btn-gold { background: var(--gold); color: var(--maroon); font-weight: 700; border: none; }
+.btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+/* CUSTOM TABLES */
+.table-card { border-radius: 15px; overflow: hidden; background: white; }
+.admission-custom-table th { background: #fdf6e3; color: var(--maroon); text-transform: uppercase; font-size: 0.8rem; padding: 15px; }
+.admission-custom-table td { padding: 15px; vertical-align: middle; border-color: #eee; }
+.level-tag { background: #eee; padding: 4px 12px; border-radius: 50px; font-size: 0.75rem; font-weight: 600; }
+
+/* ROADMAP STEPS */
+.step-card {
+  text-align: center;
+  position: relative;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  height: 100%;
+  transition: 0.3s;
+}
+
+.step-card:hover { transform: translateY(-5px); border-color: var(--gold); }
+
+.step-number {
+  width: 40px; height: 40px;
+  background: var(--maroon);
+  color: white;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 15px;
+  font-weight: 800;
+  border: 3px solid var(--gold);
+}
+
+/* DOCUMENT CHECKLIST */
+.doc-checklist { background: white; border-radius: 20px; }
+.check-icon {
+  width: 24px; height: 24px;
+  background: var(--maroon-soft);
+  color: var(--maroon);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.8rem;
+}
+
+/* ELIGIBILITY CARD */
+.eligibility-card { border-radius: 20px; }
+.text-gold-light { color: var(--gold-light); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+
+/* HELPDESK */
+.helpdesk-strip { background: white; border-top: 5px solid var(--gold); }
+.compliance-box { background: #fff5f5; border-radius: 8px; }
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 991px) {
+  .admission-hero { padding: 60px 0; }
+  .display-4 { font-size: 2.2rem; }
+  .step-card { margin-bottom: 20px; }
+}

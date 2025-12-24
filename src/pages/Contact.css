@@ -1,0 +1,226 @@
+:root {
+  --maroon: #6f102c;
+  --maroon-light: #8b1c3e;
+  --gold: #f1d27a;
+  --gold-dark: #d4af37;
+  --soft-gray: #f8f9fa;
+}
+
+.contact-wrapper { background-color: #fdfdfd; }
+
+/* HERO SECTION */
+.contact-hero {
+  background: url('/hero3.jpg') center/cover no-repeat fixed;
+  color:#fdfcfc;
+  text-align: center;
+  border-bottom: 6px solid var(--gold);
+  padding: 100px 0;
+}
+
+.contact-label {
+  background: var(--gold);
+  color: var(--maroon);
+  padding: 5px 15px;
+  border-radius: 50px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+/* CONTACT CARDS */
+.contact-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  display: flex;
+  gap: 20px;
+  border-left: 5px solid var(--maroon);
+  transition: transform 0.3s ease;
+}
+
+.contact-card:hover { transform: translateX(10px); }
+.card-icon { font-size: 1.8rem; }
+.card-details h5 { color: var(--maroon); font-weight: 700; margin-bottom: 5px; }
+.card-details p { color: #555; margin-bottom: 0; line-height: 1.5; }
+.office-hours { font-size: 0.8rem; color: #888; font-style: italic; }
+
+.helpdesk-special { background: #fffdf5; border-left-color: var(--gold-dark); }
+
+.grievance-box {
+  background: var(--soft-gray);
+  border: 1px dashed var(--maroon);
+}
+
+/* FORM STYLING */
+.form-container { border-top: 5px solid var(--maroon); }
+.form-label { font-weight: 600; color: #555; font-size: 0.9rem; }
+
+.modern-contact-form .form-control, 
+.modern-contact-form .form-select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #fcfcfc;
+}
+
+.modern-contact-form .form-control:focus {
+  border-color: var(--maroon);
+  box-shadow: 0 0 0 0.2rem rgba(111, 16, 44, 0.1);
+}
+
+.btn-maroon-submit {
+  background: var(--maroon);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.btn-maroon-submit:hover {
+  background: var(--maroon-light);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(111, 16, 44, 0.3);
+}
+
+/* MAP & FOOTER */
+.gold-line { width: 60px; height: 4px; background: var(--gold); margin-top: 10px; }
+.social-pill {
+  padding: 10px 20px;
+  border-radius: 50px;
+  background: white;
+  border: 1px solid #ddd;
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.social-pill:hover { background: var(--maroon); color: white; border-color: var(--maroon); }
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 991px) {
+  .contact-hero { padding: 60px 10px; }
+  .contact-main-content { margin-top: -30px; }
+  .info-column { margin-bottom: 40px; }
+}.contact-title {
+  font-weight: 800;
+  color: #6f102c;
+}
+
+.contact-subtitle {
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ===============================
+   SECTIONS
+================================ */
+.contact-section {
+  margin-bottom: 60px;
+}
+
+.light-bg {
+  background: #f8f9fa;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.section-heading {
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #8b1538;
+}
+
+.section-text {
+  color: #555;
+  line-height: 1.8;
+  max-width: 900px;
+}
+
+/* ===============================
+   MAP
+================================ */
+.map-responsive {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.map-responsive iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ===============================
+   CONTACT FORM
+================================ */
+.contact-form .form-control {
+  border-radius: 6px;
+}
+
+.btn-submit {
+  background: #8b1538;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 30px;
+  border: none;
+}
+
+.btn-submit:hover {
+  background: #6f102c;
+}
+
+/* ===============================
+   SOCIAL LINKS
+================================ */
+.social-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #8b1538;
+}
+
+.social-links a:hover {
+  color: #6f102c;
+}
+
+/* ===============================
+   COMPLIANCE
+================================ */
+.compliance {
+  border-top: 2px solid #d4af37;
+  padding-top: 20px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* ===============================
+   MOBILE
+================================ */
+@media (max-width: 768px) {
+  .light-bg {
+    padding: 25px;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}
